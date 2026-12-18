@@ -36,6 +36,9 @@ TARGET_SCREEN_WIDTH := 800
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/bluetooth/bt_vendor.conf:system/etc/bluetooth/bt_vendor.conf
 
+PRODUCT_PACKAGES += \
+    libbt-vendor-stock
+
 # Camera
 PRODUCT_PACKAGES += \
     camera.universal3475 \
