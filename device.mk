@@ -16,6 +16,9 @@
 
 LOCAL_PATH := device/samsung/gteslte
 
+# Soong
+PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
+
 $(call inherit-product, $(SRC_TARGET_DIR)/product/languages_full.mk)
 
 # Audio
@@ -118,5 +121,8 @@ PRODUCT_COPY_FILES += \
 # Inherit from universal3475-common
 $(call inherit-product, device/samsung/universal3475-common/device-common.mk)
 
+# Inherit from universal3475-common (Android Go configs)
+$(call inherit-product, device/samsung/universal3475-common/device-common_go.mk)
+
 # Call the proprietary setup
-$(call inherit-product, vendor/samsung/on5ltetmo/on5ltetmo-vendor.mk)
+$(call inherit-product, vendor/samsung/gteslte/gteslte-vendor.mk)

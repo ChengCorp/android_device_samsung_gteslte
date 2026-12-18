@@ -39,7 +39,7 @@ BOARD_PROVIDES_LIBRIL := true
 BOARD_NEEDS_ROAMING_PROTOCOL_FIELD := true
 
 # Init
-TARGET_INIT_VENDOR_LIB := libinit_gteslte
+TARGET_INIT_VENDOR_LIB := //$(LOCAL_PATH):libinit_gteslte
 
 # Partitions
 BOARD_HAS_NO_MISC_PARTITION:= false
@@ -53,6 +53,7 @@ BOARD_USERDATAIMAGE_PARTITION_SIZE := 4831838208
 BOARD_FLASH_BLOCK_SIZE := 4096
 
 # Kernel
+TARGET_KERNEL_SOURCE := kernel/samsung/universal3475
 TARGET_KERNEL_CONFIG := lineage-gteslte_defconfig
 
 # Shim
