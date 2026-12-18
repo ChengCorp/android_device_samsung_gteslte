@@ -120,4 +120,4 @@ PRODUCT_COPY_FILES += \
 $(call inherit-product, device/samsung/universal3475-common/device-common.mk)
 
 # Call the proprietary setup
-$(call inherit-product, vendor/samsung/on5ltetmo/on5ltetmo-vendor.mk)
+$(call inherit-product, vendor/samsung/gteslte/gteslte-vendor.mk)
