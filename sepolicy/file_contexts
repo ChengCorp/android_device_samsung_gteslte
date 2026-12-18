@@ -1,0 +1,2 @@
+# The Bluetooth HAL uses UART1 on gteslte.
+/dev/ttySAC1                 u:object_r:bluetooth_device:s0
