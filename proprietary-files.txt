@@ -6,8 +6,9 @@ vendor/firmware/bcm43454_V0154.0262.hcd|da303b891fd173b0c5934fd3947a8fd91f606e0e
 # T377W stock Bluetooth HAL: T377WVLS3BTJ1
 system/vendor/lib/libbt-vendor.so:vendor/lib/libbt-vendor.so|ef9b15022eb5caa127a54cfa320f7a154c075335
 
-# Camera
-lib/hw/camera.exynos3.so:vendor/lib/hw/camera.vendor.exynos5.so|ae8bce04c191f8ec2962d5f1160d0ef807035e23
+# Camera (J2LTE donor; Exynos3475/android_vendor_samsung lineage-17.1)
+lib/hw/camera.exynos3.so:vendor/lib/hw/camera.vendor.exynos5.so|7b25920d400073ead6b5a8abc8a96daba8eecdd8
+lib/libexynoscameraexternal.so:vendor/lib/libexynoscameraexternal.so|1fc7318994aaab56c2e8abd3dc72f0cfa476df59
 
 # Media
 # S5P Multi Format Codec
