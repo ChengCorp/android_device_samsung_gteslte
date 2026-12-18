@@ -26,6 +26,11 @@ TARGET_OTA_ASSERT_DEVICE := gteslte,gtesltetmo,gtesltebmc
 # Bluetooth
 BOARD_BLUETOOTH_BDROID_BUILDCFG_INCLUDE_DIR := $(LOCAL_PATH)/bluetooth
 
+# The stock T377W HAL is supplied by vendor/samsung/gteslte.  The Lineage
+# source module is guarded by BOARD_HAVE_BLUETOOTH_BCM in hardware/broadcom/libbt
+# (lineage-17.1); leave the Bluetooth stack enabled while selecting the prebuilt.
+BOARD_HAVE_BLUETOOTH_BCM := false
+
 # Include path
 TARGET_SPECIFIC_HEADER_PATH += $(LOCAL_PATH)/include
 

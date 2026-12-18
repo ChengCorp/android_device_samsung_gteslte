@@ -3,6 +3,8 @@
 # Bluetooth firmware
 # T377W stock firmware: T377WVLS3BTJ1
 vendor/firmware/bcm43454_V0154.0262.hcd|da303b891fd173b0c5934fd3947a8fd91f606e0ecfe1aac9f98356bc50fb71c0
+# T377W stock Bluetooth HAL: T377WVLS3BTJ1
+system/vendor/lib/libbt-vendor.so:vendor/lib/libbt-vendor.so|ef9b15022eb5caa127a54cfa320f7a154c075335
 
 # Camera
 lib/hw/camera.universal7580.so:lib/hw/camera.vendor.universal7580.so
