@@ -1,7 +1,8 @@
 # all unpinned blobs come from SM-A310F stock (A310FXXS5CTK2)
 
 # Bluetooth firmware
-vendor/firmware/bcm43438A1_V0067.0280.hcd
+# T377W stock firmware: T377WVLS3BTJ1
+vendor/firmware/bcm43454_V0154.0262.hcd|da303b891fd173b0c5934fd3947a8fd91f606e0ecfe1aac9f98356bc50fb71c0
 
 # Camera
 lib/hw/camera.universal7580.so:lib/hw/camera.vendor.universal7580.so
