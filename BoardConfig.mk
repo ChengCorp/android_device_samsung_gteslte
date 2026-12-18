@@ -57,6 +57,10 @@ BOARD_FLASH_BLOCK_SIZE := 4096
 # Kernel
 TARGET_KERNEL_CONFIG := lineage-gteslte_defconfig
 
+# Build the kernel's host tools with the host compiler: the prebuilt glibc 2.17 gcc 4.8
+# fails to link against glibc >= 2.34 (Ubuntu 22.04+) with undefined __libc_csu_init/fini.
+TARGET_KERNEL_ADDITIONAL_FLAGS += HOSTCC=gcc HOSTCXX=g++
+
 # Shim
 TARGET_LD_SHIM_LIBS += \
     /system/lib/libcamera_client.so|/vendor/lib/libcamera_client_shim.so \
