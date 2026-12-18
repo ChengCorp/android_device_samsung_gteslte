@@ -1,13 +1,17 @@
-# all unpinned blobs come from SM-A310F stock (A310FXXS5CTK2)
+# T377W blobs from stock T377WVLS3BTJ1
 
 # Bluetooth firmware
-vendor/firmware/bcm43438A1_V0067.0280.hcd
+vendor/firmware/bcm43454_V0154.0262.hcd
 
 # Camera
 lib/hw/camera.universal7580.so:lib/hw/camera.vendor.universal7580.so
 lib/libexynoscamera.so
 vendor/firmware/setfile_3l2.bin
 vendor/firmware/setfile_5e3.bin
+
+# Audio and media
+vendor/firmware/es305_fw.bin
+vendor/firmware/es305_fw_bypass.bin
 
 # Media
 # S5P Multi Format Codec
@@ -62,9 +66,8 @@ etc/wifi/nvram_net.txt:vendor/etc/wifi/nvram_net.txt
 vendor/firmware/ram_patch.fw
 
 # NFC
-etc/sec_s3fwrn5s_rfreg.bin
 lib/hw/nfc_nci.universal7580.so
-vendor/firmware/sec_s3fwrn5s_firmware.bin
+vendor/firmware/sec_s3fwrn7_firmware.bin
 
 # cbd, from boot.img and pinned to stop removal when extracting from system image
 bin/cbd:vendor/bin/cbd|1b3ec965475829467a09e86a7103bc4086e66194
