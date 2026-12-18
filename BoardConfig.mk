@@ -57,9 +57,10 @@ BOARD_FLASH_BLOCK_SIZE := 4096
 # Kernel
 TARGET_KERNEL_CONFIG := lineage-gteslte_defconfig
 
-# Build the kernel's host tools with the host compiler: the prebuilt glibc 2.17 gcc 4.8
-# fails to link against glibc >= 2.34 (Ubuntu 22.04+) with undefined __libc_csu_init/fini.
-TARGET_KERNEL_ADDITIONAL_FLAGS += HOSTCC=gcc HOSTCXX=g++
+# Link the kernel's host tools against the prebuilt gcc's own glibc 2.17 sysroot.
+# vendor/lineage adds -L/usr/lib/x86_64-linux-gnu, which mixes the sysroot's crt1.o with
+# host glibc >= 2.34 (Ubuntu 22.04+) and fails with undefined __libc_csu_init/fini.
+TARGET_KERNEL_ADDITIONAL_FLAGS += HOSTCFLAGS= CPATH=
 
 # Shim
 TARGET_LD_SHIM_LIBS += \
