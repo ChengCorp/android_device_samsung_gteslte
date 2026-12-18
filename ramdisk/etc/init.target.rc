@@ -1,3 +1,10 @@
+on property:ro.vendor.wifi.variant=t377w
+    mount none /vendor/etc/wifi/bcmdhd_apsta_t377w.bin /vendor/etc/wifi/bcmdhd_apsta.bin bind
+    mount none /vendor/etc/wifi/bcmdhd_mfg_t377w.bin /vendor/etc/wifi/bcmdhd_mfg.bin bind
+    mount none /vendor/etc/wifi/bcmdhd_sta_t377w.bin /vendor/etc/wifi/bcmdhd_sta.bin bind
+    mount none /vendor/etc/wifi/nvram_mfg_t377w.txt /vendor/etc/wifi/nvram_mfg.txt bind
+    mount none /vendor/etc/wifi/nvram_net_t377w.txt /vendor/etc/wifi/nvram_net.txt bind
+
 on boot
     # Update cpusets now that processors are up
     write /dev/cpuset/foreground/cpus 0-3

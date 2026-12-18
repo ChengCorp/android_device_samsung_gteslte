@@ -19,6 +19,8 @@ include device/samsung/universal3475-common/BoardConfigCommon.mk
 
 LOCAL_PATH := device/samsung/gteslte
 
+BOARD_SEPOLICY_DIRS += $(LOCAL_PATH)/sepolicy
+
 TARGET_OTA_ASSERT_DEVICE := gteslte,gtesltetmo,gtesltebmc
 
 # Bluetooth

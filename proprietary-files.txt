@@ -54,11 +54,17 @@ vendor/lib/libyasalgo.so
 vendor/etc/yas_set.cfg
 
 # Wifi
+# T377W Wi-Fi blobs from stock T377WVLS3BTJ1, pinned; extracting from another variant keeps them
 etc/wifi/bcmdhd_apsta.bin:vendor/etc/wifi/bcmdhd_apsta.bin
+etc/wifi/bcmdhd_apsta.bin:vendor/etc/wifi/bcmdhd_apsta_t377w.bin|7a1f422c3183480ff27b0c79baa09c7760328e99
 etc/wifi/bcmdhd_mfg.bin:vendor/etc/wifi/bcmdhd_mfg.bin
+etc/wifi/bcmdhd_mfg.bin:vendor/etc/wifi/bcmdhd_mfg_t377w.bin|632d8c284a3b28cac81bb510419994747403eb5c
 etc/wifi/bcmdhd_sta.bin:vendor/etc/wifi/bcmdhd_sta.bin
+etc/wifi/bcmdhd_sta.bin:vendor/etc/wifi/bcmdhd_sta_t377w.bin|0743acbaff6c9a95a4432fcf7172125a1c538bc7
 etc/wifi/nvram_mfg.txt:vendor/etc/wifi/nvram_mfg.txt
+etc/wifi/nvram_mfg.txt:vendor/etc/wifi/nvram_mfg_t377w.txt|2c82dbe6b5f2a568f39581ba888e161fb9e9d7bb
 etc/wifi/nvram_net.txt:vendor/etc/wifi/nvram_net.txt
+etc/wifi/nvram_net.txt:vendor/etc/wifi/nvram_net_t377w.txt|18b0d2cd558d8944bd2cf8fa09d19ba4f990c23b
 vendor/firmware/ram_patch.fw
 
 # NFC

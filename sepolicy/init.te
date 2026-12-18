@@ -1,0 +1,2 @@
+# T377W Wi-Fi blobs replace the shared files via init bind mounts.
+allow init vendor_configs_file:file mounton;
