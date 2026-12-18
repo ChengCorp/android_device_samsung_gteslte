@@ -4,7 +4,7 @@
 vendor/firmware/bcm43454_V0154.0262.hcd
 
 # Camera
-lib/hw/camera.universal7580.so:lib/hw/camera.vendor.universal7580.so
+lib/hw/camera.exynos3.so:lib/hw/camera.vendor.universal7580.so
 lib/libexynoscamera.so
 vendor/firmware/setfile_3l2.bin
 vendor/firmware/setfile_5e3.bin
@@ -49,10 +49,9 @@ app/mcRegistry/fffffffff0000000000000000000001e.tlbin:vendor/app/mcRegistry/ffff
 
 # RIL
 lib/libsec-ril.so
-lib/libsec-ril-dsds.so
 
 # Sensors
-lib/hw/sensors.universal7580.so
+lib/hw/sensors.universal3475.so:lib/hw/sensors.universal7580.so
 lib/libsensorservice.so
 vendor/lib/libyasalgo.so
 vendor/etc/yas_set.cfg
@@ -66,7 +65,6 @@ etc/wifi/nvram_net.txt:vendor/etc/wifi/nvram_net.txt
 vendor/firmware/ram_patch.fw
 
 # NFC
-lib/hw/nfc_nci.universal7580.so
 vendor/firmware/sec_s3fwrn7_firmware.bin
 
 # cbd, from boot.img and pinned to stop removal when extracting from system image
