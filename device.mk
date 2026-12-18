@@ -102,11 +102,12 @@ PRODUCT_COPY_FILES += \
 # Properties
 -include $(LOCAL_PATH)/system_prop.mk
 
+# Call the proprietary setup before the common vendor package so this
+# device's stock T377W Wi-Fi files win duplicate destinations.
+$(call inherit-product, vendor/samsung/gteslte/gteslte-vendor.mk)
+
 # Inherit from universal3475-common
 $(call inherit-product, device/samsung/universal3475-common/device-common.mk)
 
 # Inherit from universal3475-common (Android Go configs)
 $(call inherit-product, device/samsung/universal3475-common/device-common_go.mk)
-
-# Call the proprietary setup
-$(call inherit-product, vendor/samsung/gteslte/gteslte-vendor.mk)
