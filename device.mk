@@ -118,3 +118,11 @@ $(call inherit-product, device/samsung/universal3475-common/device-common.mk)
 
 # Inherit from universal3475-common (Android Go configs)
 $(call inherit-product, device/samsung/universal3475-common/device-common_go.mk)
+# Keep legacy android_usb and adbd enabled on every split partition.
+PRODUCT_SYSTEM_PROPERTIES += persist.sys.usb.config=mtp,adb
+PRODUCT_PRODUCT_PROPERTIES += persist.sys.usb.config=mtp,adb
+PRODUCT_VENDOR_PROPERTIES += persist.sys.usb.config=mtp,adb
+PRODUCT_SYSTEM_EXT_PROPERTIES += persist.sys.usb.config=mtp,adb
+PRODUCT_ODM_PROPERTIES += persist.sys.usb.config=mtp,adb
+PRODUCT_ODM_DLKM_PROPERTIES += persist.sys.usb.config=mtp,adb
+PRODUCT_VENDOR_DLKM_PROPERTIES += persist.sys.usb.config=mtp,adb
