@@ -44,7 +44,6 @@ lib/libsec-ril.so
 
 # Sensors
 lib/hw/sensors.universal3475.so:vendor/lib/hw/sensors.universal3475.so
-lib/libsensorservice.so
 
 # Wifi
 etc/wifi/bcmdhd_apsta.bin:vendor/etc/wifi/bcmdhd_apsta.bin
